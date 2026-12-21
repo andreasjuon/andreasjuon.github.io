@@ -13,13 +13,14 @@ const PUBLICATION_TYPE_ORDER: PublicationType[] = ['book', 'peer-reviewed', 'boo
 // Lower rank means higher priority in the list
 const STATUS_RANK: Record<string, number> = {
   forthcoming: 0,
-  "R&R": 1,
-  "under-review": 2,
-  "first-draft": 3,
-  "in-preparation": 4
+  "conditionally-accepted": 1,
+  "R&R": 2,
+  "under-review": 3,
+  "first-draft": 4,
+  "in-preparation": 5
 };
 
-const DEFAULT_STATUS_RANK = 5
+const DEFAULT_STATUS_RANK = 6
 
 function getYearNumber(p: PublicationItem): number {
   if (p.year) {
